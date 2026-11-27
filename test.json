@@ -1,25 +1,15 @@
-
 {
-    "AppUpdate": {
-        "force_update": false,
-        "update_message": "هذا التطبيق لم يعد مدعوماً، يرجى تثبيت النسخة الجديدة للاستمرار.",
-        "update_url": "https://play.google.com/store/apps/details?id=om.tech.chebbilal"
-    },
-    "Ads": {
-        "ad_status": "1",
-        "test_mode": "1",
-        "ad_banner": "admob",
-        "ad_inter": "admob",
-        "ad_native": "none",
-        "openapp": "admob",
-        "back_up": "none",
-        "ad_interval": 5,
-        "AdMob": {
-            "banner": "ca-app-pub-3940256099942544/9214589741",
-            "interstitial": "ca-app-pub-3940256099942544/1033173712",
-            "rewarded": "ca-app-pub-3940256099942544/5224354917",
-            "native": "ca-app-pub-3940256099942544/2247696110",
-            "appopen": "ca-app-pub-3940256099942544/9257395921"
-        }
-    }
+  "ad_status": "0",
+  "ad_type": "admob",
+  "admob_banner_unit_id": "ca-app-pub-3940256099942544/6300978111",
+  "admob_interstitial_unit_id": "ca-app-pub-3940256099942544/1033173712",
+  "admob_rewarded_ad_id": "ca-app-pub-3940256099942544/5224354917",
+  "admob_native_unit_id": "ca-app-pub-3940256099942544/2247696110",
+  "admob_app_open_ad_unit_id": "ca-app-pub-3940256099942544/9257395921",
+  "onesignal_app_id": "",
+  "AppUpdate": {
+    "force_update": false,
+    "update_message": "هذا التطبيق لم يعد مدعوماً، يرجى تثبيت النسخة الجديدة للاستمرار.",
+    "update_url": "https://play.google.com/store/apps/details?id=com.dve.zawamil"
+  }
 }
