@@ -5,7 +5,7 @@
         "update_url": "https://play.google.com/store/apps/details?id=com.tech.zawamil"
     },
     "Ads": {
-        "ad_status": "0",
+        "ad_status": "1",
         "test_mode": "0",
         "ad_banner": "admob",
         "ad_inter": "none",
